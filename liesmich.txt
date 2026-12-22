@@ -1,0 +1,28 @@
+Sokoban fuer GeoWorks 1 - Version 1.0
+=====================================
+
+Kistenschieben mit animierter Grafik: Die Lagerarbeiterin schiebt jede
+Kiste auf eine leuchtende Lampe. Sie kann nur schieben, nicht ziehen, und
+nur eine Kiste auf einmal.
+
+Installation
+  GeoWorks beenden, SOKOBAN.GEO nach GEOWORKS\WORLD kopieren, GeoWorks
+  starten und im GeoManager "Sokoban" doppelklicken.
+
+Bedienung
+  Pfeiltasten        gehen und schieben (gedrueckt halten: weitergehen)
+  Klick auf ein Feld dorthin gehen
+  Klick auf Kiste    schieben, wenn sie direkt daneben steht
+  U / Rueckschritt   Zug zurueck, beliebig oft
+  R                  Level neu starten
+  N / P              naechstes / voriges Level
+  F3                 Verlassen
+
+Menues: Spiel (Neu starten, Zug zurueck, Loesung zeigen, Info, Verlassen),
+Level (Erstes, Voriges, Naechstes, Hoechstes), Hilfe.
+
+60 eigene Level mit 1 bis 6 Kisten, alle loesbar; rechts steht die kleinste
+moegliche Zahl von Schueben. Drei Level sind von Anfang an frei, jedes
+geschaffte gibt weitere frei. Spielstand: GEOWORKS\STATE\SOKOBAN.SAV.
+
+Copyright 2026 Johannes Moeller, Apache-Lizenz 2.0.

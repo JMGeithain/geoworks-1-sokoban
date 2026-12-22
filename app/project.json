@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "name": "sokoban",
+  "kind": "application",
+  "backend": "ensemble12",
+  "cpu": "8086",
+  "long_name": "Sokoban",
+  "token": "SKBN",
+  "sources": [
+    {
+      "language": "nasm",
+      "path": "sokoban.nasm"
+    }
+  ],
+  "view": {
+    "width": 640,
+    "height": 470
+  },
+  "native_runtime_tested": true
+}

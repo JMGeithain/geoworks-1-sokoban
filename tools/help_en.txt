@@ -1,0 +1,56 @@
+# Sokoban help -> real help window (tools/gen_helptext.py).
+S To scroll this help…
+B Use the scroll bar on the right or the buttons Page Up and Page Down at the bottom of the window. Close or Esc ends the help.
+
+H WHAT IS IT ABOUT?
+T Crates are standing around in the warehouse. The worker has to push every
+T crate onto one of the glowing lamps in the floor. It does not matter which
+T crate goes to which lamp. A crate on a lamp turns yellow and gets a green
+T tick. When all of them are in place, the level is solved.
+
+H RULES
+B The worker walks up, down, left and right.
+B She can only push a crate, never pull it.
+B She can only push one crate at a time. If there is a wall or a second
+C crate behind it, it will not move.
+T On the right you see your moves and pushes, the smallest possible number
+T of pushes (Optimal) and your best result.
+
+H CONTROLS
+B Arrow keys: walk and push. Hold a key down to go on walking.
+B Click on a free cell: the worker walks there by the shortest way.
+B Click on a crate right next to her: push this crate.
+B U or Backspace: take back the last move, as often as you like.
+B R: restart the level.
+B N: next level (when it is open). P: previous level.
+B Click, Space or Enter after a solved level: go on.
+
+H MENUS AND BUTTONS
+B Game > Restart Level: play the level again from the start.
+B Game > Undo: take back the last move.
+B Game > Show Solution: the level starts again and the worker shows a
+C solution with the fewest pushes. An arrow key or a click ends the show.
+C A solution shown does not count as solved.
+B Game > About Sokoban: version, copyright and licence.
+B Game > Exit (F3): ends the game.
+B Level: first, previous, next or highest open level.
+B The buttons below the menus: Restart Level, Undo and Next Level.
+
+H STARS, LEVELS AND PROGRESS
+T You get three stars for the smallest possible number of pushes, two for
+T at most a quarter plus two pushes more, otherwise one.
+T There are 60 levels with one to six crates; all can be solved. At first
+T three levels are open. A solved level opens the next three, so you can
+T skip a level that is too hard. The warehouse looks different every 15
+T levels. Progress and best results are kept in
+T GEOWORKS\STATE\SOKOBAEN.SAV.
+
+H WINDOW
+T The window can be made larger and used full-screen. The pictures grow
+T with it.
+
+H TIPS
+B A crate in a corner without a lamp is lost: use Undo.
+B A crate at a wall cannot get away from this wall any more.
+B First think from which side each crate has to be pushed, then walk.
+B Often a crate has to go aside first to clear the way.

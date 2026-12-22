@@ -1,0 +1,60 @@
+# Sokoban Hilfe -> echtes Hilfefenster (tools/gen_helptext.py).
+# Zeilen: "H " Ueberschrift, "T " Text, "B " Aufzaehlung, "C " Fortsetzung
+# einer Aufzaehlung, "S " hervorgehobene Zeile, leere Zeile = Absatzende.
+S Zum Blättern in dieser Hilfe…
+B Die Bildlaufleiste rechts benutzen oder die Knöpfe Seite hoch und Seite runter unten im Fenster. Schließen oder Esc beendet die Hilfe.
+
+H WORUM GEHT ES?
+T Im Lager stehen Kisten herum. Die Lagerarbeiterin soll jede Kiste auf
+T eine der leuchtenden Lampen im Boden schieben. Welche Kiste auf welche
+T Lampe kommt, ist gleich. Steht eine Kiste richtig, wird sie gelb und
+T bekommt einen grünen Haken. Stehen alle richtig, ist das Level geschafft.
+
+H REGELN
+B Die Arbeiterin geht nach oben, unten, links und rechts.
+B Sie kann eine Kiste nur schieben, nicht ziehen.
+B Sie schafft nur eine Kiste auf einmal. Steht dahinter eine Wand oder
+C eine zweite Kiste, geht es nicht weiter.
+T Rechts stehen deine Schritte und Schübe, die kleinste mögliche Zahl
+T von Schüben (Optimal) und dein Rekord.
+
+H BEDIENUNG
+B Pfeiltasten: gehen und schieben. Taste gedrückt halten: weitergehen.
+B Klick auf ein freies Feld: die Arbeiterin geht auf dem kürzesten Weg
+C dorthin.
+B Klick auf eine Kiste direkt neben ihr: diese Kiste schieben.
+B U oder Rückschritt: den letzten Schritt zurücknehmen, so oft man will.
+B R: das Level neu starten.
+B N: nächstes Level (wenn es schon frei ist). P: voriges Level.
+B Klick, Leertaste oder Eingabe nach einem geschafften Level: weiter.
+
+H MENÜS UND KNÖPFE
+B Spiel > Neu starten: das Level noch einmal von vorn.
+B Spiel > Zug zurück: den letzten Schritt zurücknehmen.
+B Spiel > Lösung zeigen: das Level beginnt von vorn, und die Arbeiterin
+C macht eine Lösung mit den wenigsten Schüben vor. Eine Pfeiltaste oder
+C ein Klick beendet das Vormachen. Eine gezeigte Lösung zählt nicht als
+C geschafft.
+B Spiel > Info über Sokoban: Version, Copyright und Lizenz.
+B Spiel > Verlassen (F3): beendet das Spiel.
+B Level: erstes, voriges, nächstes oder höchstes freies Level.
+B Die Knöpfe unter den Menüs: Neu starten, Zug zurück und Nächstes Level.
+
+H STERNE, LEVEL UND SPIELSTAND
+T Drei Sterne gibt es für die kleinste mögliche Zahl von Schüben, zwei
+T für höchstens ein Viertel und zwei Schübe mehr, sonst einen.
+T Es gibt 60 Level mit einer bis sechs Kisten; alle sind lösbar. Zu Beginn
+T sind drei Level frei. Ein geschafftes Level gibt die nächsten drei frei:
+T ein zu schweres Level kann man also überspringen. Alle 15 Level sieht das
+T Lager anders aus. Spielstand und Rekorde stehen in
+T GEOWORKS\STATE\SOKOBAN.SAV.
+
+H FENSTER
+T Das Fenster lässt sich vergrößern und bildschirmfüllend benutzen. Die
+T Bilder werden dabei größer.
+
+H TIPPS
+B Eine Kiste in einer Ecke ohne Lampe ist verloren: Zug zurück.
+B Eine Kiste an einer Wand kommt von dieser Wand nicht mehr weg.
+B Erst überlegen, von wo jede Kiste geschoben werden muss, dann gehen.
+B Oft muss eine Kiste zuerst ein Stück zur Seite, damit der Weg frei wird.
